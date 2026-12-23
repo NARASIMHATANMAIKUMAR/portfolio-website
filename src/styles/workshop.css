@@ -1,0 +1,73 @@
+#c5 h3{color:#fffaf0}
+.intro h1{letter-spacing:-.055em}
+.intro .headline{font-size:min(6.74vw,103px)}
+.headline span span{display:inline-block}
+.headline>span{white-space:nowrap}
+.bot>svg{translate:var(--drift,0) 0;transition:translate .45s ease-out}
+button,a{transition:transform .18s,background-color .18s,color .18s}
+button:active,a:active{transform:translateY(2px)}
+#c1,#c2,#c3,#c4,#c5{background-image:linear-gradient(var(--from),transparent 80px)}
+#c1{--from:#e4effa}#c2{--from:#fffaf0}#c3{--from:#ffd76b}#c4{--from:#fffaf0}#c5{--from:#e4effa}
+.buddy{display:block;width:125px;flex:none;overflow:visible}
+.sectionTitle{display:flex;align-items:center;justify-content:space-between}
+.bench>.buddy{width:89px;position:absolute;top:-47px;right:8px;transform:rotate(9deg)}
+.bench>small{margin-top:12px}
+#c5 .buddy{width:90%;max-width:340px;justify-self:center}
+.farewell{position:fixed;top:84px;right:5%;z-index:20;text-align:center;padding:12px 24px;background:#ffd76b;border:2px solid;border-radius:15px;box-shadow:4px 5px #151d31;font-weight:bold;pointer-events:none}
+.waving .arm,.repair{transform-origin:42px 83px;animation:wave .42s ease-in-out infinite alternate}
+.repair{transform-origin:110px 88px;animation-duration:1.3s}
+@keyframes wave{to{transform:rotate(19deg)}}
+.toolshop,.personal,.pathway{display:grid;grid-template-columns:2fr 3fr;gap:6%;align-items:center;margin:28px 0 52px}
+.drawers{display:grid;gap:6px;padding:10px;background:#151d31;border-radius:12px}
+.drawers button{padding:18px 20px;font-size:clamp(16px,1.6vw,23px);letter-spacing:-.035em;font-weight:600;background:#fffaf0;border-radius:4px}
+.drawers button span{margin-left:auto;font:13px monospace}
+.drawers button[aria-pressed=true]{transform:translateX(14px);box-shadow:4px 4px #151d31;background:#ffd76b}
+.drawers button:hover{background:#ffcfaf;color:#151d31}
+.tray{animation:rise .35s}
+.evidence{width:100%;justify-content:space-between;border-bottom:1px solid var(--line);font-weight:600;font-size:20px;padding:9px 0}
+.personal{padding:35px 0 50px;border-bottom:1px solid var(--line)}
+.personal figure{transform:rotate(-4deg);padding:14px;background:white;border:1px solid;box-shadow:6px 7px #151d31;width:90%;margin:auto;position:relative}
+.personal figure:before{content:'';position:absolute;top:-15px;left:32%;width:36%;height:35px;background:#ffd76bbe;transform:rotate(8deg);z-index:1}
+.personal img{margin:0;max-height:390px}
+.personal figcaption{padding:12px 0 6px}
+.personal h3{margin-top:14px;font-size:clamp(33px,4vw,60px)}
+.personal h4{margin:0;font-size:20px}
+.personal p{margin:14px 0}
+.scribble{font:italic 23px/1.2 'Segoe Print','Bradley Hand',Georgia,serif;color:#ae3719;display:block;transform:rotate(-2deg);margin-top:28px}
+.pipeline{border-radius:8px;border:1px solid #151d31}
+.pipeline.flow0{background:#ffdabc}.pipeline.flow1{background:#dae1ff}.pipeline.flow2{background:#cbead5}.pipeline.flow3{background:#ffe6a5}
+.pipeline small{color:#151d31}
+.pipeline .actions{margin:14px 0}
+.pipeline .actions button{background:#fffaf0;padding:9px 12px;color:#151d31}
+.pipeline .actions button:hover,.pipeline .actions button[aria-pressed=true]{background:#151d31;color:white}
+.pathway{grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+.pathway ol{padding:0;margin:0;list-style:none}
+.pathway li{display:flex;align-items:center;gap:9px;font-size:14px;padding:8px 0}
+.pathway li span{display:grid;place-items:center;flex:none;width:25px;height:25px;border:1px solid;border-radius:50%}
+.done span{background:#151d31;color:white}
+.pathway [aria-current]{font-weight:bold;color:#151d31}
+.skipped{text-decoration:line-through}
+.readout{display:grid;justify-items:center;gap:10px;font-size:14px;text-align:center;border:1px solid;padding:18px 12px;background:#fffaf0;box-shadow:3px 4px #151d31;border-radius:5px}
+.readout strong{animation:rise .3s}
+@media(max-width:860px){
+ .intro .headline{font-size:12.6vw}
+ .toolshop,.personal{grid-template-columns:1fr;gap:34px}
+ .personal figure{max-width:310px}
+ .sectionTitle .buddy{width:78px}
+ .feature{gap:60px}
+ .drawers button{padding:12px}
+ #c5 .buddy{margin:34px auto 0;width:170px}
+ #c5{padding-top:96px}
+ #c1,#c2,#c3,#c4{padding-top:92px}
+}
+@media(max-width:620px){
+ .pathway{grid-template-columns:1fr}
+ .pathway li{padding:4px 0}
+ .readout .buddy{width:64px}
+ .pipeline{padding:13px}
+ .sectionTitle h2{font-size:clamp(30px,8vw,45px)}
+ .sectionTitle .buddy{width:58px}
+ dialog h2{font-size:36px;overflow-wrap:anywhere}
+}
+@media(prefers-reduced-motion:reduce){.bot>svg{translate:none!important}.feature{opacity:1!important;transform:none!important}}
+@media(max-width:960px){header .emailMe{margin-left:auto}}
